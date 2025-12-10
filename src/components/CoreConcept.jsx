@@ -1,5 +1,5 @@
-export default function CoreConcept(props) {
-    const {title, description, image} = props;
+export default function CoreConcept({title, description, image}) {
+    console.log('CORE CONCEPT');
     return (
         <li>
             <img src={image} alt={image}/>
